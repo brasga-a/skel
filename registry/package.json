@@ -1,0 +1,24 @@
+{
+  "name": "@skelsh/registry",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "exports": {
+    "./components/*": "./components/*"
+  },
+  "scripts": {
+    "build": "echo 'No build step required for registry'",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ark-ui/solid": "^4.10.2",
+    "@kobalte/core": "^0.13.11",
+    "clsx": "^2.1.1",
+    "lucide-solid": "^0.563.0",
+    "solid-js": "^1.9.11",
+    "tailwind-merge": "^3.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

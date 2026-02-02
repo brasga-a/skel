@@ -1,14 +1,15 @@
 {
   "name": "skel",
+  "private": true,
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types"
   },
-  "dependencies": {
-    "astro": "^5.17.1"
+  "packageManager": "pnpm@10.17.0",
+  "devDependencies": {
+    "turbo": "^2.8.1"
   }
 }

@@ -1,0 +1,30 @@
+{
+  "name": "@skelsh/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "private": false,
+  "author": {
+    "name": "brasga"
+  },
+  "description": "CLI tool for skelsh component registry",
+  "bin": {
+    "skelsh": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsup",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3",
+    "@types/node": "^22.10.5"
+  }
+}

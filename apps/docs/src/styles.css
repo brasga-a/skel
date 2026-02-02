@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@skelsh/registry/lib/styles.css";
+@source "@skelsh/registry/components/**/*.tsx";
+
+@theme {
+  /* Registra as animações para usar como classe (ex: animate-accordion-down) */
+  --animate-accordion-down: accordion-down 250ms ease-in-out;
+  --animate-accordion-up: accordion-up 200ms ease-in-out;
+
+  /* Define os Keyframes usando a variável que o Ark injeta */
+  @keyframes accordion-down {
+    from {
+      opacity: 0.01;
+      height: 0;
+    }
+    to {
+      opacity: 1;
+      height: var(--height); /* Variável mágica do Ark UI */
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      opacity: 1;
+      height: var(--height);
+    }
+    to {
+      opacity: 0.01;
+      height: 0;
+    }
+  }
+}
