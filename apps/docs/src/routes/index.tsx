@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/solid-router";
 import { Component, Github } from "lucide-solid";
 
-
 export const Route = createFileRoute('/')({
   component: Index,
 })
@@ -27,6 +26,7 @@ function Index(){
               <div class="flex space-x-4">
                 <a href="#" class="bg-primary hover:bg-primary/85 text-secondary px-2 py-1 rounded-sm font-medium text-sm flex items-center justify-center"><Component size={16} class="mr-2"/> View Components</a>
                 <a href="#" class="border px-2 py-1 rounded-sm font-medium text-sm flex items-center justify-center hover:bg-muted"><Github size={16} class="mr-2"/> View on Github</a>
+                
               </div>
             </div>
           </div>
